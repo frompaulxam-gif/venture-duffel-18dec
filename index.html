@@ -6,7 +6,36 @@ dialog{width:100%;height:100%;max-width:100%;max-height:100%;border:0;padding:0;
 @media(min-width:1550px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}nav{gap:18px}.top{margin:18px 0}.status{gap:10px}}
 @media(max-width:700px){:root{scroll-padding-top:64px}.grid{grid-template-columns:1fr;gap:24px}nav{justify-content:space-between;min-height:50px;gap:7px;font-size:.86rem}nav b{display:none}.top{display:block;margin:13px 0 15px}h1{font-size:1.52rem;margin-bottom:6px}.status select,.vote select,figcaption select{font-size:16px}.status{justify-content:space-between;gap:4px}.sub{display:block;margin:8px 0 12px}h2{font-size:1.17rem}.hint{font-size:.83rem}.row{margin-top:7px}.noteRow{gap:12px}.vote button,button,select{min-height:42px}.grid article{max-width:490px;width:100%;margin:auto}#bar.active{top:50px}#bar{gap:6px;font-size:.85rem;flex-wrap:nowrap}#bar span{overflow-wrap:anywhere}.controls button{font-size:.89rem;padding:5px 8px;min-width:0}#shell{gap:7px;padding-inline:10px}#shell h3{font-size:.95rem}#shell .controls{gap:5px}#screens{gap:7px}#screens.pair figcaption select{width:100%;max-width:100%}.pair figcaption strong{font-size:.82rem}#saved{font-size:.8rem}.detail .vote{gap:4px}.noteRow .text{min-height:38px}#shell .vote select{max-width:94px}#jump .links{gap:8px}#shell .row small{display:none}}@media(max-width:370px){nav{font-size:.81rem}.status{font-size:.83rem}#shell .controls{gap:2px}#shell .controls button{padding:5px}#shell h3{font-size:.86rem}.noteRow{gap:9px}}
 @media(max-width:610px) and (orientation:portrait){#screens.pair{flex-direction:column;gap:12px}#screens.pair figcaption strong{width:auto}#screens.pair figcaption select{max-width:40%;width:auto;padding:3px;min-height:35px;font-size:.9rem}#screens.pair figcaption{justify-content:space-between;flex-wrap:nowrap}#screens.pair figure{gap:3px}}
-#lock{padding:8vh 8vw}#large[open]{display:flex;flex-direction:column}#large>div{display:flex;padding:10px 18px;align-items:center;justify-content:space-between}#large section{flex:1;min-height:0;overflow:auto}#large img{width:100%;height:100%;object-fit:contain}#large img.pixels{width:auto;height:auto;max-width:none}img.loading{opacity:0}.frame:has(.loading),.image:has(.loading){background:linear-gradient(110deg,#eee 0%,#f6f6f6 52%,#eee 100%)}h1 small{font-size:16px;letter-spacing:0;vertical-align:top}textarea,select{font-size:16px!important}.vote select{max-width:110px;padding-inline:6px}.vote button{min-width:0}.vote{flex-wrap:wrap}</style></head><body><p id="lock">Opening your review…</p><script>'use strict';
+#lock{padding:8vh 8vw}#large[open]{display:flex;flex-direction:column}#large>div{display:flex;padding:10px 18px;align-items:center;justify-content:space-between}#large section{flex:1;min-height:0;overflow:auto}#large img{width:100%;height:100%;object-fit:contain}#large img.pixels{width:auto;height:auto;max-width:none}img.loading{opacity:0}.frame:has(.loading),.image:has(.loading){background:linear-gradient(110deg,#eee 0%,#f6f6f6 52%,#eee 100%)}h1 small{font-size:16px;letter-spacing:0;vertical-align:top}textarea,select{font-size:16px!important}.vote select{max-width:110px;padding-inline:6px}.vote button{min-width:0}.vote{flex-wrap:wrap}#repair{border-top:1px solid var(--line);padding-top:18px;margin-bottom:28px}
+#repair article:not([hidden]){display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(22px,4vw,58px);align-items:center;max-width:1030px;margin:auto}
+#repair .image{aspect-ratio:896/1200;max-width:min(100%,54svh);margin:auto}
+#repair .col{min-width:0}
+#repair h2{font-size:clamp(20px,2vw,28px);margin:0 0 4px;line-height:1.16}
+#repair .hint{font-size:.94rem;margin-top:7px;max-width:42ch}
+#repair .eyebrow{display:block;color:var(--blue);font-size:.83rem;font-weight:600;letter-spacing:.04em;margin-bottom:8px}
+#repair .swatches{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:420px;margin:21px 0 19px}
+#repair .swatches a{min-width:0;font-size:.9rem;line-height:1.5}
+#repair .patch{display:block;position:relative;aspect-ratio:1.25;overflow:hidden;background:#eee;margin-bottom:6px}
+#repair .patch img{position:absolute;display:block;width:800%;max-width:none;left:-468.75%;top:-564%;height:auto}
+#repair .rateHeader{margin-bottom:10px;font-size:.93rem;border-top:1px solid var(--line);padding-top:16px;display:flex;flex-wrap:wrap;gap:10px;align-items:baseline;justify-content:space-between}
+#repair .rateHeader a{font-size:.89rem}
+#repair .picks{color:var(--muted);margin-top:14px;font-size:.85rem;display:flex;gap:12px;flex-wrap:wrap}
+#repair .picks:empty{display:none}
+@media(max-width:750px){
+ #repair{padding-top:13px;margin-bottom:16px}
+ #repair article:not([hidden]){display:block;max-width:465px}
+ #repair .image{max-width:min(100%,40svh);margin:0 auto 15px}
+ #repair h2{font-size:1.25rem}
+ #repair .eyebrow{font-size:.78rem;margin-bottom:4px}
+ #repair .hint{font-size:.87rem;margin-top:5px}
+ #repair .swatches{margin:11px 0 14px}
+ #repair .patch{aspect-ratio:1.63}
+ #repair .patch img{top:-744%}
+ #repair .rateHeader{padding-top:12px}
+ nav{font-size:clamp(12px,3.35vw,14px);gap:6px}nav a,nav summary{white-space:nowrap}
+}
+@media(max-width:359px){nav{gap:4px;font-size:11.8px;padding-inline:9px}}
+</style></head><body><p id="lock">Opening your review…</p><script>'use strict';
 const params=new URLSearchParams(location.hash.slice(1)),secret=params.get('k'),room=params.get('r'),encoder=new TextEncoder(),decoder=new TextDecoder(),htmlNode=document.getElementById('lock'),msg=x=>htmlNode.textContent=x;
 const namespace='duffel-v1-'+room,site='https://textdb.dev/api/data/vd-'+room;
 let aes,items,packed,board;
@@ -25,13 +54,13 @@ async function large(url){let g=document.getElementById('large'),img=g.querySele
 async function start(){
 if(!/^[0-9a-f]{64}$/.test(secret)||!/^[a-f0-9]{36}$/.test(room))return msg('Open the full link from your review note.');
 try{aes=await crypto.subtle.importKey('raw',Uint8Array.from(secret.match(/../g),h=>parseInt(h,16)),{name:'AES-GCM'},false,['encrypt','decrypt']);
-let data=JSON.parse(decoder.decode(await content('collection.bin')));items=data.items;packed=data.packed;document.body.innerHTML=data.body;document.title='Duffel QC · Venture Archives';document.getElementById('largeClose').onclick=()=>document.getElementById('large').close();boot()
+let data=JSON.parse(decoder.decode(await content('collection-r6.bin')));items=data.items;packed=data.packed;document.body.innerHTML=data.body;document.title='Duffel QC · Venture Archives';document.getElementById('largeClose').onclick=()=>document.getElementById('large').close();boot()
 }catch{msg('Unable to open. Check your connection and reopen the full link in Notes.')}}
 start()
 
 function boot(){
 'use strict';
-const $=s=>document.getElementById(s),list=s=>[...document.querySelectorAll(s)],isFile=location.protocol==='file:',d=$('view'),statusNode=$('saved'),engine=t=>['studio','model'].includes(t.section)?'OpenAI':t.section==='flow'?'Google Flow':'Antigravity',groups={campaign:'more',retired:'out'},by=Object.fromEntries(items.map(t=>[t.id,t]));
+const $=s=>document.getElementById(s),list=s=>[...document.querySelectorAll(s)],isFile=location.protocol==='file:',d=$('view'),statusNode=$('saved'),engine=t=>t.section==='repair'?'Retouch':['studio','model'].includes(t.section)?'OpenAI':t.section==='flow'?'Google Flow':'Antigravity',groups={campaign:'more',retired:'out'},by=Object.fromEntries(items.map(t=>[t.id,t]));
 const scores=Array.from({length:10},(_,i)=>'<option value="'+(i+1)+'">'+(i+1)+'/10</option>').join(''),link=(url,label)=>'<a data-full="'+url+'" href="#large">'+label+'</a>';
 const selectable=t=>!t.ref,main=t=>t.versions[0],localKey='venture-duffel-qc-v1',votes=['Keep','Maybe','Pass'];
 let answers={},pending=new Map(),locks=new Set(),errorSet=new Set(),pin=[],current=null,ver={},loaded=false,paired=false;
@@ -98,17 +127,30 @@ function controls(t,detail=false){
  if(!detail)more+='<button data-pin class="text">Compare</button>';
  return '<div data-entry="'+t.id+'">'+buttons(t)+'<div class="noteRow">'+more+'</div><textarea placeholder="Your notes on '+t.id+'" aria-label="Notes for '+t.id+'" hidden maxlength="1500"></textarea><p class="smallnote"></p><small class="based"></small></div>'
 }
+
+function mountRepair(a,t,v){
+ const before=main(by.F10),src=photo=>'<img '+(true?'data-img':'src')+'="'+photo.url+'" alt="">',crop=(photo,name)=>'<a '+(true?'href="#large" data-full="'+photo.url+'"':'target="_blank" rel="noopener" href="'+photo.url+'"')+'><span class="patch">'+src(photo)+'</span>'+name+'</a>';
+ a.innerHTML='<button class="image" data-open="'+t.id+'" aria-label="Inspect the revised portrait">'+src(v)+'</button>'+
+ '<div class="col"><span class="eyebrow">'+t.id+' · Revised portrait</span><h2>Shirt embroidery removed</h2>'+
+ '<p class="hint">The pinstripes continue through the repair. The duffel print and the rest of the portrait are unchanged.</p>'+
+ '<div class="swatches">'+crop(before,'F10 · Original')+crop(v,'F10B · Edited')+'</div>'+
+ '<div class="rateHeader"><strong>Rate the edit</strong>'+link(v.url,'Full size · 896 × 1200')+'</div>'+controls(t)+
+ '<div class="picks"><a href="#F10" data-locate="F10">Original feedback</a><a href="#openai">All photos</a></div></div>';
+ $('repair').append(a);
+ if(true)for(let el of a.querySelectorAll('img'))paint(el,'full');
+}
+
 function make(t,i){
  const a=document.createElement('article');a.id=t.id;let v=main(t);
- a.innerHTML='<button class="image" aria-label="Open '+t.id+' '+t.title+'" data-open="'+t.id+'"><img '+(i>=3?'loading="lazy"':'')+' decoding="async" data-img="'+v.url+'" alt="'+engine(t)+' · '+t.title+'"></button><div class="row"><h3>'+title(t)+'</h3><a class="showfile" href="#large" data-full="'+v.url+'">Full size</a></div>'+controls(t);
- observe.observe(a.querySelector('img'));$(t.section==='flow'?'flowSet':t.section).appendChild(a);
+ if(t.section==='repair'){mountRepair(a,t,v)}else{a.innerHTML='<button class="image" aria-label="Open '+t.id+' '+t.title+'" data-open="'+t.id+'"><img '+(i>=3?'loading="lazy"':'')+' decoding="async" data-img="'+v.url+'" alt="'+engine(t)+' · '+t.title+'"></button><div class="row"><h3>'+title(t)+'</h3><a class="showfile" href="#large" data-full="'+v.url+'">Full size</a></div>'+controls(t);
+ observe.observe(a.querySelector('img'));$(t.section==='flow'?'flowSet':t.section).appendChild(a);}
  const l=document.createElement('details');l.innerHTML='<summary>'+engine(t)+' · '+t.id+' · '+t.title+'</summary><div class="links"><a href="#'+t.id+'" data-locate="'+t.id+'">Show photo</a>'+t.versions.map(v=>link(v.url,v.label)).join('')+(t.flow?link(t.flow,'Flow'):'')+'</div>';$('jump').appendChild(l)
 }
 function route(t){if(groups[t.section])$(groups[t.section]).open=true}
 function filter(){
  const wanted=$('filter').value;for(let t of items){let a=answer(t);$(t.id).hidden=!!wanted&&(!selectable(t)||(wanted==='Unreviewed'?decided(a):wanted==='With notes'?!a.note.trim():wanted!==a.vote))}
  for(let k of ['studio','model','archive','campaign','retired','flowSet']){let empty=!$(k).querySelector('article:not([hidden])');$(k).hidden=empty;if(groups[k]){$(groups[k]).hidden=empty;if(wanted&&!empty)$(groups[k]).open=true}}
- $('openai').hidden=$('studio').hidden&&$('model').hidden;$('modelTitle').hidden=$('model').hidden;
+ $('repair').hidden=$('F10B').hidden;$('openai').hidden=$('studio').hidden&&$('model').hidden;$('modelTitle').hidden=$('model').hidden;
  $('anti').hidden=$('archive').hidden&&$('campaign').hidden&&$('retired').hidden;$('flow').hidden=$('flowSet').hidden;
  $('empty').hidden=items.some(t=>!$(t.id).hidden);$('resume').disabled=!items.some(t=>selectable(t)&&!decided(answer(t))&&!$(t.id).hidden);
 }
@@ -146,7 +188,7 @@ $('resume').onclick=()=>{let t=visible().find(t=>selectable(t)&&!decided(answer(
 $('saved').onclick=()=>[...errorSet].forEach(id=>{errorSet.delete(id);push(id)});
 document.addEventListener('click',e=>{
  const a=e.target.closest('button,a');if(!$('menu').contains(e.target)||a?.tagName==='A')$('menu').open=false;if(!a)return;
- const z=a.dataset;if(z.full){e.preventDefault();large(z.full);return}if(a.tagName==='A'&&a.hash){e.preventDefault();if(z.locate)locate(by[z.locate]);else{const el=$(a.hash.slice(1));if(el?.hidden)reset();el?.scrollIntoView()}}if(z.open){ver[z.open]=0;show(by[z.open])}
+ const z=a.dataset;if(a.closest('.picks')&&a.hash==='#openai')reset();if(z.full){e.preventDefault();large(z.full);return}if(a.tagName==='A'&&a.hash){e.preventDefault();if(z.locate)locate(by[z.locate]);else{const el=$(a.hash.slice(1));if(el?.hidden)reset();el?.scrollIntoView()}}if(z.open){ver[z.open]=0;show(by[z.open])}
  if(a.closest('nav')&&['#anti','#openai','#flow'].includes(a.hash)&&$(a.hash.slice(1)).hidden)reset();
  let box=a.closest('[data-entry]');if(!box)return;let t=by[box.dataset.entry];if('v'in z)update(t,{vote:answer(t).vote===z.v?'':z.v});if('pin'in z)togglePin(t);
  if('note'in z){let field=box.querySelector('textarea');field.hidden=!field.hidden;sync(t);if(!field.hidden)field.focus();else if(!d.open)filter()}
